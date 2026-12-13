@@ -1,9 +1,28 @@
 [
   {
+    "slug": "ado-ado-s-best-adobum",
+    "name": "Ado - Ado's Best Adobum",
+    "artist": "Ado",
+    "album": "Ado's Best Adobum",
+    "format": [
+      "cd"
+    ],
+    "year": 2025,
+    "genre": "J-Pop",
+    "edition": "Standard",
+    "status": "Pre-Order",
+    "personalRating": null,
+    "favorite": false,
+    "image": "https://blob.cede.ch/catalog/19067000/19067869_1_92.jpg?v=12"
+  },
+  {
     "slug": "arcane-season-1-ost",
     "name": "Arcane - Season 1 OST",
     "artist": "Arcane",
     "album": "Season 1 Soundtrack",
+    "format": [
+      "vinyl"
+    ],
     "year": 2021,
     "genre": "Soundtrack",
     "edition": "2026 Limited Edition",
@@ -17,6 +36,9 @@
     "name": "Arcane - Season 2 OST",
     "artist": "Arcane",
     "album": "Season 2 Soundtrack",
+    "format": [
+      "vinyl"
+    ],
     "year": 2024,
     "genre": "Soundtrack",
     "edition": "2026 Limited Edition",
@@ -30,6 +52,9 @@
     "name": "Asaf Avidan - Anagnorisis",
     "artist": "Asaf Avidan",
     "album": "Anagnorisis",
+    "format": [
+      "vinyl"
+    ],
     "year": 2020,
     "genre": "Folk",
     "edition": "Standard",
@@ -43,6 +68,9 @@
     "name": "Asaf Avidan - Unfurl",
     "artist": "Asaf Avidan",
     "album": "Unfurl",
+    "format": [
+      "vinyl"
+    ],
     "year": 2025,
     "genre": "Folk",
     "edition": "Standard",
@@ -52,10 +80,29 @@
     "image": "https://images.squarespace-cdn.com/content/v1/66d08e0f3174ae1c60294d6c/95dfc9c6-1149-4892-bf49-e8c57c3c5d30/AA_UNFURL_Album+Cover+-+3000X3000+%281%29.jpg"
   },
   {
+    "slug": "attack-on-titan-the-final-season-ost",
+    "name": "Attack On Titan - The FInal Season OST",
+    "artist": "Attack on Titan",
+    "album": "The Final Season OST",
+    "format": [
+      "cd"
+    ],
+    "year": 2024,
+    "genre": "Soundtrack",
+    "edition": "Standard",
+    "status": "Pre-Order",
+    "personalRating": null,
+    "favorite": false,
+    "image": "https://s.pacn.ws/1/p/18i/attack-on-titan-the-final-season-original-sound-track-complete-a-801415.2.jpg?v=sfma3n&width=600"
+  },
+  {
     "slug": "barns-courtney-supernatural",
     "name": "Barns Courtney - Supernatural",
     "artist": "Barns Courtney",
     "album": "Supernatural",
+    "format": [
+      "vinyl"
+    ],
     "year": 2024,
     "genre": "Alternative",
     "edition": null,
@@ -69,6 +116,9 @@
     "name": "C2C - Tetra",
     "artist": "C2C",
     "album": "Tetra",
+    "format": [
+      "vinyl"
+    ],
     "year": 2012,
     "genre": "Electronic",
     "edition": "Blue and Purple Edition",
@@ -82,6 +132,9 @@
     "name": "Caravan Palace - Chronologic",
     "artist": "Caravan Palace",
     "album": "Chronologic",
+    "format": [
+      "vinyl"
+    ],
     "year": 2019,
     "genre": "Electro swing",
     "edition": null,
@@ -95,6 +148,9 @@
     "name": "Caravan Palace - Gangbusters Melody Club",
     "artist": "Caravan Palace",
     "album": "Gangbusters Melody Club",
+    "format": [
+      "vinyl"
+    ],
     "year": 2024,
     "genre": "Electro swing",
     "edition": "Exclusive Color",
@@ -108,6 +164,9 @@
     "name": "Daft Punk - Random Access Memories",
     "artist": "Daft Punk",
     "album": "Random Access Memories",
+    "format": [
+      "vinyl"
+    ],
     "year": 2013,
     "genre": "Electronic",
     "edition": "Standard",
@@ -121,6 +180,9 @@
     "name": "Daniel Pemberton - Spider-Man - Across the Spider-Verse",
     "artist": "Daniel Pemberton",
     "album": "Spider-Man - Across the Spider-Verse",
+    "format": [
+      "vinyl"
+    ],
     "year": 2023,
     "genre": "Soundtrack",
     "edition": "White and Dark Edition",
@@ -134,6 +196,9 @@
     "name": "Gorillaz - The Mountain",
     "artist": "Gorillaz",
     "album": "The Mountain",
+    "format": [
+      "vinyl"
+    ],
     "year": 2026,
     "genre": "Alternative",
     "edition": "Standard",
@@ -147,6 +212,9 @@
     "name": "Hazbin Hotel - Season 1 & 2 OST",
     "artist": "Hazbin Hotel",
     "album": "Season 1 & 2 OST",
+    "format": [
+      "vinyl"
+    ],
     "year": 2025,
     "genre": "Soundtrack",
     "edition": "Special Edition",
@@ -160,6 +228,9 @@
     "name": "Hollywood Undead - Hotel Kalifornia",
     "artist": "Hollywood Undead",
     "album": "Hotel Kalifornia",
+    "format": [
+      "vinyl"
+    ],
     "year": 2022,
     "genre": "Rock",
     "edition": null,
@@ -173,6 +244,9 @@
     "name": "Imagine Dragons - Mercury Act 1",
     "artist": "Imagine Dragons",
     "album": "Mercury Act 1",
+    "format": [
+      "vinyl"
+    ],
     "year": 2021,
     "genre": "Pop",
     "edition": "Standard",
@@ -186,6 +260,9 @@
     "name": "Imagine Dragons - Mercury Act 2",
     "artist": "Imagine Dragons",
     "album": "Mercury Act 2",
+    "format": [
+      "vinyl"
+    ],
     "year": 2022,
     "genre": "Pop",
     "edition": "Standard",
@@ -199,6 +276,9 @@
     "name": "Larian Studio - Baldur's Gate 3",
     "artist": "Larian Studio",
     "album": "Baldur's Gate 3",
+    "format": [
+      "vinyl"
+    ],
     "year": 2023,
     "genre": "Soundtrack",
     "edition": null,
@@ -208,10 +288,29 @@
     "image": null
   },
   {
+    "slug": "lena-raine-celeste-soundtrack",
+    "name": "Lena Raine - Celeste Soundtrack",
+    "artist": "Lena Raine",
+    "album": "Celeste Soudtrack",
+    "format": [
+      "vinyl"
+    ],
+    "year": null,
+    "genre": null,
+    "edition": "Aurora and Strawberry colorway",
+    "status": "Pre-Order",
+    "personalRating": null,
+    "favorite": false,
+    "image": "https://i.discogs.com/eDYw7Ed3F4kkR8PWf9XQ1yNL3SI3QzWpyrE4C2hbB8g/rs:fit/g:sm/q:90/h:600/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1OTU1/NTQ4LTE2OTA4ODc5/MzYtNzg5My5qcGVn.jpeg"
+  },
+  {
     "slug": "linkin-park-a-thousand-suns",
     "name": "Linkin Park - A Thousand Suns",
     "artist": "Linkin Park",
     "album": "A Thousand Suns",
+    "format": [
+      "vinyl"
+    ],
     "year": 2010,
     "genre": "Rock",
     "edition": null,
@@ -225,6 +324,9 @@
     "name": "Linkin Park - From Zero",
     "artist": "Linkin Park",
     "album": "From Zero",
+    "format": [
+      "vinyl"
+    ],
     "year": 2024,
     "genre": "Rock",
     "edition": "Petrol Blue Edition",
@@ -238,6 +340,9 @@
     "name": "Linkin Park - Living Things",
     "artist": "Linkin Park",
     "album": "Living Things",
+    "format": [
+      "vinyl"
+    ],
     "year": 2012,
     "genre": "Rock",
     "edition": "Standard",
@@ -251,6 +356,9 @@
     "name": "Linkin Park - The Hunting Party",
     "artist": "Linkin Park",
     "album": "The Hunting Party",
+    "format": [
+      "vinyl"
+    ],
     "year": 2014,
     "genre": "Rock",
     "edition": "Translucent Light Blue Limited Edition",
@@ -264,12 +372,15 @@
     "name": "Lorien Testard - Clair Obscur",
     "artist": "Lorien Testard",
     "album": "Clair Obscur: Expedition 33 Soundtrack",
+    "format": [
+      "vinyl"
+    ],
     "year": 2025,
     "genre": "Soundtrack",
     "edition": "Color Edition",
-    "status": "Pre-Order",
+    "status": "Owned",
     "personalRating": null,
-    "favorite": false,
+    "favorite": true,
     "image": "https://blob.cede.ch/catalog/19123000/19123609_1_92.jpg?v=1"
   },
   {
@@ -277,6 +388,9 @@
     "name": "Maneskin - Rush",
     "artist": "Maneskin",
     "album": "Rush",
+    "format": [
+      "vinyl"
+    ],
     "year": 2023,
     "genre": "Rock",
     "edition": "White Vinyl Silver Foil Edition",
@@ -290,6 +404,9 @@
     "name": "Mika - Life in Cartoon Motion",
     "artist": "Mika",
     "album": "Life in Cartoon Motion",
+    "format": [
+      "vinyl"
+    ],
     "year": 2007,
     "genre": "Pop",
     "edition": "Standard",
@@ -303,6 +420,9 @@
     "name": "Mika - My Name is Michael Holbrook",
     "artist": "Mika",
     "album": "My Name is Michael Holbrook",
+    "format": [
+      "vinyl"
+    ],
     "year": 2019,
     "genre": "Pop",
     "edition": null,
@@ -316,6 +436,9 @@
     "name": "Mika - No Place in Heaven",
     "artist": "Mika",
     "album": "No Place in Heaven",
+    "format": [
+      "vinyl"
+    ],
     "year": 2015,
     "genre": "Pop",
     "edition": null,
@@ -329,6 +452,9 @@
     "name": "Mike Shinoda - Post Traumatic",
     "artist": "Mike Shinoda",
     "album": "Post Traumatic",
+    "format": [
+      "vinyl"
+    ],
     "year": 2018,
     "genre": "Hip hop",
     "edition": null,
@@ -342,6 +468,9 @@
     "name": "Minecraft - Volume Alpha",
     "artist": "Minecraft",
     "album": "Volume Alpha",
+    "format": [
+      "vinyl"
+    ],
     "year": 2011,
     "genre": "Soundtrack",
     "edition": null,
@@ -355,6 +484,9 @@
     "name": "Muse - Absolution",
     "artist": "Muse",
     "album": "Absolution",
+    "format": [
+      "vinyl"
+    ],
     "year": 2003,
     "genre": "Rock",
     "edition": "Standard",
@@ -368,6 +500,9 @@
     "name": "Muse - Black Holes and Revelations",
     "artist": "Muse",
     "album": "Black Holes and Revelations",
+    "format": [
+      "vinyl"
+    ],
     "year": 2006,
     "genre": "Rock",
     "edition": "Standard",
@@ -381,6 +516,9 @@
     "name": "Muse - Drones",
     "artist": "Muse",
     "album": "Drones",
+    "format": [
+      "vinyl"
+    ],
     "year": 2015,
     "genre": "Rock",
     "edition": null,
@@ -394,12 +532,15 @@
     "name": "Muse - Origin of Symmetry",
     "artist": "Muse",
     "album": "Origin of Symmetry",
+    "format": [
+      "vinyl"
+    ],
     "year": 2001,
     "genre": "Rock",
     "edition": "Standard",
     "status": "Owned",
     "personalRating": null,
-    "favorite": true,
+    "favorite": false,
     "image": "https://upload.wikimedia.org/wikipedia/en/3/35/Muse_-_Origin_of_Symmetry_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
   },
   {
@@ -407,6 +548,9 @@
     "name": "Muse - The 2nd Law",
     "artist": "Muse",
     "album": "The 2nd Law",
+    "format": [
+      "vinyl"
+    ],
     "year": 2012,
     "genre": "Rock",
     "edition": null,
@@ -420,6 +564,9 @@
     "name": "Muse - The Wow Signal",
     "artist": "Muse",
     "album": "The Wow Signal",
+    "format": [
+      "vinyl"
+    ],
     "year": 2026,
     "genre": "Rock",
     "edition": "Translucent Rosette Nebula",
@@ -433,6 +580,9 @@
     "name": "Muse - Will of the People",
     "artist": "Muse",
     "album": "Will of the People",
+    "format": [
+      "vinyl"
+    ],
     "year": 2022,
     "genre": "Rock",
     "edition": null,
@@ -446,6 +596,9 @@
     "name": "Old Gods of Asgard - Rebirth",
     "artist": "Old Gods of Asgard",
     "album": "Rebirth - Greatest Hits",
+    "format": [
+      "vinyl"
+    ],
     "year": 2023,
     "genre": "Rock",
     "edition": null,
@@ -459,6 +612,9 @@
     "name": "Panic at the Disco - Death of a Bachelor",
     "artist": "Panic at the Disco",
     "album": "Death of a Bachelor",
+    "format": [
+      "vinyl"
+    ],
     "year": 2016,
     "genre": "Pop",
     "edition": null,
@@ -472,6 +628,9 @@
     "name": "Panic at the Disco - Pray for the Wicked",
     "artist": "Panic at the Disco",
     "album": "Pray for the Wicked",
+    "format": [
+      "vinyl"
+    ],
     "year": 2018,
     "genre": "Pop",
     "edition": null,
@@ -485,6 +644,9 @@
     "name": "Parov Stelar - Artifact",
     "artist": "Parov Stelar",
     "album": "Artifact",
+    "format": [
+      "vinyl"
+    ],
     "year": 2025,
     "genre": "Electro swing",
     "edition": "Standard",
@@ -498,6 +660,9 @@
     "name": "Royal Blood - Typhoons",
     "artist": "Royal Blood",
     "album": "Typhoons",
+    "format": [
+      "vinyl"
+    ],
     "year": 2021,
     "genre": "Rock",
     "edition": null,
@@ -511,6 +676,9 @@
     "name": "Shaka Ponk - Shaka Ponk",
     "artist": "Shaka Ponk",
     "album": "Shaka Ponk",
+    "format": [
+      "vinyl"
+    ],
     "year": 2023,
     "genre": "Rock",
     "edition": null,
@@ -524,6 +692,9 @@
     "name": "Shaka Ponk - The Black Pixel Ape",
     "artist": "Shaka Ponk",
     "album": "The Black Pixel Ape",
+    "format": [
+      "vinyl"
+    ],
     "year": 2014,
     "genre": "Rock",
     "edition": "Standard",
@@ -537,12 +708,15 @@
     "name": "Shaka Ponk - The White Pixel Ape",
     "artist": "Shaka Ponk",
     "album": "The White Pixel Ape",
+    "format": [
+      "vinyl"
+    ],
     "year": 2014,
     "genre": "Rock",
     "edition": "Standard",
     "status": "Owned",
     "personalRating": null,
-    "favorite": false,
+    "favorite": true,
     "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdn.sortiraparis.com%2Fimages%2F80%2F1665%2F105133-sortie-du-nouvel-album-de-shaka-ponk-the-white-pixel-ape.jpg&f=1&nofb=1&ipt=f0bb73115ee4e7aa16eb25eb64d621211e451e0bc7180eeaada3b84f507f4cdc&ipo=images"
   },
   {
@@ -550,6 +724,9 @@
     "name": "Sia - Reasonable Woman",
     "artist": "Sia",
     "album": "Reasonable Woman",
+    "format": [
+      "vinyl"
+    ],
     "year": 2024,
     "genre": "Pop",
     "edition": null,
@@ -563,6 +740,9 @@
     "name": "Sia - This is Acting",
     "artist": "Sia",
     "album": "This is Acting",
+    "format": [
+      "vinyl"
+    ],
     "year": 2016,
     "genre": "Pop",
     "edition": null,
@@ -576,6 +756,9 @@
     "name": "Stromae - Multitude",
     "artist": "Stromae",
     "album": "Multitude",
+    "format": [
+      "vinyl"
+    ],
     "year": 2022,
     "genre": "Pop",
     "edition": "Standard",
@@ -589,12 +772,15 @@
     "name": "Stromae - Racine Carrée",
     "artist": "Stromae",
     "album": "Racine Carrée",
+    "format": [
+      "vinyl"
+    ],
     "year": 2013,
     "genre": "Pop",
     "edition": "Standard",
     "status": "Owned",
     "personalRating": null,
-    "favorite": true,
+    "favorite": false,
     "image": "https://static.fnac-static.com/multimedia/Images/FR/NR/72/20/51/5316722/1507-1/tsp20171106114246/Racine-carree.jpg"
   },
   {
@@ -602,6 +788,9 @@
     "name": "Supertramp - The very best of Supertramp",
     "artist": "Supertramp",
     "album": "The very best of Supertramp",
+    "format": [
+      "vinyl"
+    ],
     "year": 1989,
     "genre": "Rock",
     "edition": null,
@@ -615,10 +804,13 @@
     "name": "Tom Cardy - Artificial Intelligence",
     "artist": "Tom Cardy",
     "album": "Artificial Intelligence",
+    "format": [
+      "vinyl"
+    ],
     "year": 2021,
     "genre": "Comedy",
     "edition": "Alien Green Blob",
-    "status": "Pre-Order",
+    "status": "Wanted",
     "personalRating": null,
     "favorite": false,
     "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.genius.com%2Ff52ad93534e100ef948890526ee27876.1000x1000x1.png&f=1&nofb=1&ipt=7fb42bb75c59aa8cf30af049387125749a685cd30ae21f41464e658d2c702081&ipo=images"
@@ -628,6 +820,9 @@
     "name": "Tom Cardy - Big Dumb Idiot",
     "artist": "Tom Cardy",
     "album": "Big Dumb Idiot",
+    "format": [
+      "vinyl"
+    ],
     "year": 2022,
     "genre": "Comedy",
     "edition": "Alien Green Blob",
@@ -641,6 +836,9 @@
     "name": "Tom Cardy - The Dancefloor at the End of the Universe",
     "artist": "Tom Cardy",
     "album": "The Dancefloor at the End of the Universe",
+    "format": [
+      "vinyl"
+    ],
     "year": 2024,
     "genre": "Comedy",
     "edition": "Alien Green Blob",
@@ -654,6 +852,9 @@
     "name": "Twenty One Pilots - Blurryface",
     "artist": "Twenty One Pilots",
     "album": "Blurryface",
+    "format": [
+      "vinyl"
+    ],
     "year": 2015,
     "genre": "Alternative",
     "edition": null,
@@ -667,6 +868,9 @@
     "name": "Twenty One Pilots - Breach",
     "artist": "Twenty One Pilots",
     "album": "Breach",
+    "format": [
+      "vinyl"
+    ],
     "year": 2025,
     "genre": "Alternative",
     "edition": "Red Edition",
@@ -680,6 +884,9 @@
     "name": "Twenty One Pilots - Trench",
     "artist": "Twenty One Pilots",
     "album": "Trench",
+    "format": [
+      "vinyl"
+    ],
     "year": 2018,
     "genre": "Alternative",
     "edition": null,
@@ -693,6 +900,9 @@
     "name": "Twenty One Pilots - Vessel",
     "artist": "Twenty One Pilots",
     "album": "Vessel",
+    "format": [
+      "vinyl"
+    ],
     "year": 2012,
     "genre": "Alternative",
     "edition": "Silver Edition",
@@ -706,6 +916,9 @@
     "name": "Woodkid - Death Stranding",
     "artist": "Woodkid",
     "album": "Death Stranding",
+    "format": [
+      "vinyl"
+    ],
     "year": 2025,
     "genre": "Soundtrack",
     "edition": null,
@@ -719,6 +932,9 @@
     "name": "Woodkid - S16",
     "artist": "Woodkid",
     "album": "S16",
+    "format": [
+      "vinyl"
+    ],
     "year": 2020,
     "genre": "Alternative",
     "edition": null,
@@ -732,6 +948,9 @@
     "name": "Woodkid - The Golden Age",
     "artist": "Woodkid",
     "album": "The Golden Age",
+    "format": [
+      "vinyl"
+    ],
     "year": 2013,
     "genre": "Alternative",
     "edition": "Standard",
@@ -739,5 +958,21 @@
     "personalRating": null,
     "favorite": false,
     "image": "https://i.discogs.com/F1jS_sM7yiohix6WgktYMvhiK7qrBuDkI4owMlaQyKk/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ0NjY2/MzktMTQ0NDAyNzAw/NS04NDYzLnBuZw.jpeg"
+  },
+  {
+    "slug": "yoasobi-the-book-for",
+    "name": "Yoasobi - The book for.",
+    "artist": "Yoasobi",
+    "album": "The Book for.",
+    "format": [
+      "vinyl"
+    ],
+    "year": 2026,
+    "genre": "J-Pop",
+    "edition": "Art edition",
+    "status": "Owned",
+    "personalRating": null,
+    "favorite": false,
+    "image": "https://i.discogs.com/Dka9IWYhzJWU7KzgtjddsCGVWoBNLfILJgv7u2kvTZA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MDQy/NzgxLTE3ODU3Mjgz/NzAtNzcwOC5qcGVn.jpeg"
   }
 ]

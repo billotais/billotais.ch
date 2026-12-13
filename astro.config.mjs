@@ -9,6 +9,8 @@ export default defineConfig({
     '/gaming': '/elca-gaming',
     '/fr/collections': '/fr/',
     '/fr/gaming': '/fr/elca-gaming',
+    '/collections/vinyls': '/collections/music',
+    '/fr/collections/vinyls': '/fr/collections/music',
   },
   integrations: [svelte()],
   devToolbar: { enabled: false },

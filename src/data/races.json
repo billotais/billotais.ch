@@ -27,12 +27,12 @@
     "slug": "christmas-run-2026",
     "name": "Christmas Run - 2026",
     "date": "2026-12-12",
-    "upcoming": true,
+    "upcoming": false,
     "distance": 4.8,
     "goalTime": null,
-    "finalTime": null,
-    "paceSec": null,
-    "pace": null,
+    "finalTime": "23m 43s",
+    "paceSec": 296,
+    "pace": "4:56 /km",
     "dnf": false
   },
   {

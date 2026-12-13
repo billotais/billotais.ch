@@ -16,7 +16,7 @@ Personal site of Loïs Bilat (Senior AI Engineer). Astro 7 static site (Node 22+
 ## Structure
 
 - `src/pages/` – `index.astro` (home), `cv.astro`, `projects.astro`, `elca-gaming.astro` (`/gaming` redirects to it, see `astro.config.mjs`; its data is in `public/elca-gaming/`, gated in the `Caddyfile`), `blog/`, `collections/*`
-  (tv-shows, races, vinyls, board-games, video-games, teas, books). `/collections` redirects to `/`.
+  (tv-shows, races, music, board-games, video-games, teas, books). `/collections` redirects to `/`, `/collections/vinyls` to `/collections/music`.
 - `src/layouts/Layout.astro` – nav (sticky gradient bar), footer, SEO meta. The Collections
   dropdown shows each collection's icon. The footer has © on the left and the LinkedIn / GitHub icons on the right
   (not in the nav).
@@ -91,8 +91,8 @@ Decisions taken while redesigning it, so they aren't re-litigated:
   (chosen over under the stats, next to the role, under "Full CV", and text links in the bio).
 - **Removed on purpose:** the "View CV" / LinkedIn / GitHub buttons in the hero (replaced by the icons above), the
   accordion and chips versions of the career block, the green/white "live" dot next to the date.
-- **"Beyond work":** white section below the band with four cards (TV shows, races, board games, vinyls) and
-  pills for video games and teas. TV picks = latest watched rated 9+; board games from `featured.json`; vinyls
+- **"Beyond work":** white section below the band with four cards (TV shows, races, board games, music) and
+  pills for video games and teas. TV picks = latest watched rated 9+; board games from `featured.json`; albums (vinyl or CD)
   marked `favorite` in the vault; races = latest finished plus the next upcoming one.
 
 Ideas that were discussed but not done: moving "Full CV →" directly under the timeline, a softer fade at the
@@ -100,9 +100,12 @@ bottom edge of the band, enlarging the TV poster thumbnails so the TV card has n
 
 ## Collections notes
 
-- **Vinyls:** `year` (original release year) and `genre` (one broad genre: Rock, Alternative, Pop, Soundtrack…) come
+- **Music (vinyls + CDs):** one collection, `src/data/music.json`, page `/collections/music`. Vault notes live in
+  `Collections/Music` (`type: music`, template `Templates/Music.md` asks for the format); `format` is a list, `[vinyl]`, `[cd]` or `[vinyl, cd]`
+  (one note per album even if owned twice), missing = vinyl. Cards show LP/CD badges in the top-right corner of the cover (not in the meta line, it pushed the edition around), wanted CDs get a silver disc,
+  and the *All · Vinyl · CD* filter chips (`music-format`) appear only once both formats exist. `year` (original release year) and `genre` (one broad genre: Rock, Alternative, Pop, Soundtrack…) come
   from the vault notes. The sort chips (artist / year by decade / genre) are client-side, hidden without JS, and the
-  choice is saved in `localStorage` (`vinyl-sort`). The `.chips .chip` styles are shared in `global.css`.
+  choice is saved in `localStorage` (`music-sort`, old `vinyl-sort` still read). The `.chips .chip` styles are shared in `global.css`.
 - **Races:** `npm run import-gpx` writes per race the SVG thumbnail, `ll` (lat/lon for the map) and `prof`
   (`[km, m, lat, lon]` every 100 m, smoothed). `gain`/`loss` come from the smoothed profile, not the raw GPS
   elevation (raw summing counted noise as climbing). Cards that have a route open a `<dialog>` (Leaflet map +

@@ -1,24 +1,27 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
-import vinyls from '../../data/vinyls.json';
+import music from '../../data/music.json';
 import { getLang, ui } from '../../i18n';
 
 const lang = getLang(Astro.url);
 const text = {
-  en: { description: 'Vinyl records I own, and the ones I am waiting for.', owned: 'owned', preOrdered: 'pre-ordered', wishlist: 'on the wishlist', preOrderedTitle: 'Pre-ordered', wishlistTitle: 'Wishlist', sortBy: 'Sort by', artist: 'Artist', year: 'Year', genre: 'Genre' },
-  fr: { description: 'Les vinyles que je possède, et ceux que j\'attends.', owned: 'possédés', preOrdered: 'précommandés', wishlist: 'sur la liste de souhaits', preOrderedTitle: 'Précommandés', wishlistTitle: 'Liste de souhaits', sortBy: 'Trier par', artist: 'Artiste', year: 'Année', genre: 'Genre' },
+  en: { description: 'Records and CDs I own, and the ones I am waiting for.', owned: 'owned', preOrdered: 'pre-ordered', wishlist: 'on the wishlist', preOrderedTitle: 'Pre-ordered', wishlistTitle: 'Wishlist', sortBy: 'Sort by', artist: 'Artist', year: 'Year', genre: 'Genre', format: 'Format', all: 'All', vinyl: 'Vinyl', cd: 'CD' },
+  fr: { description: 'Les vinyles et CD que je possède, et ceux que j\'attends.', owned: 'possédés', preOrdered: 'précommandés', wishlist: 'sur la liste de souhaits', preOrderedTitle: 'Précommandés', wishlistTitle: 'Liste de souhaits', sortBy: 'Trier par', artist: 'Artiste', year: 'Année', genre: 'Genre', format: 'Format', all: 'Tout', vinyl: 'Vinyle', cd: 'CD' },
 }[lang];
 const sorts = [['artist', text.artist], ['year', text.year], ['genre', text.genre]];
+const formats = [['all', text.all], ['vinyl', text.vinyl], ['cd', text.cd]];
+// Short labels on the cards
+const formatTag: Record<string, string> = { vinyl: 'LP', cd: 'CD' };
 
-type Vinyl = typeof vinyls[0];
+type Vinyl = typeof music[0];
 
 const byArtist = (a: Vinyl, b: Vinyl) =>
   (a.artist ?? '').localeCompare(b.artist ?? '') || (a.album ?? '').localeCompare(b.album ?? '');
 
-const owned = vinyls.filter(v => v.status === 'Owned').sort(byArtist);
-const preOrdered = vinyls.filter(v => v.status === 'Pre-Order').sort(byArtist);
-const wanted = vinyls.filter(v => v.status === 'Wanted').sort(byArtist);
+const owned = music.filter(v => v.status === 'Owned').sort(byArtist);
+const preOrdered = music.filter(v => v.status === 'Pre-Order').sort(byArtist);
+const wanted = music.filter(v => v.status === 'Wanted').sort(byArtist);
 
 const subtitle = [
   `${owned.length} ${text.owned}`,
@@ -36,24 +39,43 @@ function hue(name: string) {
   return h;
 }
 
-// What the client-side sort reads (see the script below)
-const sortData = (v: Vinyl) => ({ 'data-artist': v.artist, 'data-album': v.album, 'data-year': v.year, 'data-genre': v.genre });
+// What the client-side sort and filter read (see the script below)
+const sortData = (v: Vinyl) => ({
+  'data-artist': v.artist,
+  'data-album': v.album,
+  'data-year': v.year,
+  'data-genre': v.genre,
+  'data-format': v.format.join(' '),
+});
+// The format filter only makes sense once both formats are in the collection
+const hasBothFormats = ['vinyl', 'cd'].every(f => music.some(v => v.format.includes(f)));
+const isCd = (v: Vinyl) => !v.format.includes('vinyl');
 ---
 
 <Layout
-  title={ui[lang].vinyls}
+  title={ui[lang].music}
   description={text.description}
   activeNav="collections"
   pageSubtitle={subtitle}
 >
   <main class="container page">
-    <div class="sort-bar" id="vinyl-sort" hidden>
+    <div class="sort-bar" id="music-controls" hidden>
       <span class="sort-label">{text.sortBy}</span>
       <div class="chips" role="group" aria-label={text.sortBy}>
         {sorts.map(([value, label], i) => (
           <button class:list={['chip', { active: i === 0 }]} type="button" data-sort={value} aria-pressed={i === 0 ? 'true' : 'false'}>{label}</button>
         ))}
       </div>
+      {hasBothFormats && (
+        <>
+          <span class="sort-label sort-label-gap">{text.format}</span>
+          <div class="chips" role="group" aria-label={text.format}>
+            {formats.map(([value, label], i) => (
+              <button class:list={['chip', { active: i === 0 }]} type="button" data-format={value} aria-pressed={i === 0 ? 'true' : 'false'}>{label}</button>
+            ))}
+          </div>
+        </>
+      )}
     </div>
 
     <div>
@@ -66,6 +88,7 @@ const sortData = (v: Vinyl) => ({ 'data-artist': v.artist, 'data-album': v.album
                 : <div class="media-card-img vinyl-card-img media-card-img-placeholder"><Icon name="disc" size="36" /></div>
               }
               {isSpecial(v) && <span class="foil" aria-hidden="true"></span>}
+              <span class="format-tags">{v.format.map(f => <span class="format-tag">{formatTag[f]}</span>)}</span>
             </div>
             <div class="media-card-body">
               <div class="media-card-title">{v.album}</div>
@@ -79,7 +102,7 @@ const sortData = (v: Vinyl) => ({ 'data-artist': v.artist, 'data-album': v.album
       </div>
 
       {preOrdered.length > 0 && (
-        <section class="vinyl-section">
+        <section class="vinyl-section" data-section>
           <h2 class="cv-section-title">{text.preOrderedTitle}</h2>
           <div class="media-grid media-grid-small" data-sortable>
             {preOrdered.map(v => (
@@ -90,6 +113,7 @@ const sortData = (v: Vinyl) => ({ 'data-artist': v.artist, 'data-album': v.album
                     : <div class="media-card-img vinyl-card-img media-card-img-placeholder"><Icon name="disc" size="36" /></div>
                   }
                   {isSpecial(v) && <span class="foil" aria-hidden="true"></span>}
+                  <span class="format-tags">{v.format.map(f => <span class="format-tag">{formatTag[f]}</span>)}</span>
                 </div>
                 <div class="media-card-body">
                   <div class="media-card-title">{v.album}</div>
@@ -106,11 +130,11 @@ const sortData = (v: Vinyl) => ({ 'data-artist': v.artist, 'data-album': v.album
     </div>
 
     {wanted.length > 0 && (
-      <section class="vinyl-section">
+      <section class="vinyl-section" data-section>
         <h2 class="cv-section-title">{text.wishlistTitle}</h2>
         <div class="media-grid media-grid-small" data-sortable>
           {wanted.map(v => (
-            <div class="sleeve-card" style={`--h:${hue(v.name)}`} {...sortData(v)}>
+            <div class:list={['sleeve-card', { cd: isCd(v) }]} style={`--h:${hue(v.name)}`} {...sortData(v)}>
               <div class="sleeve">
                 <div class="sleeve-disc"></div>
                 <div class="sleeve-cover">
@@ -193,6 +217,33 @@ const sortData = (v: Vinyl) => ({ 'data-artist': v.artist, 'data-album': v.album
   .special:hover .foil { opacity: 0.75; }
   .special { border-color: color-mix(in srgb, #d4a017 55%, var(--color-border)); }
 
+  .sort-label-gap { margin-left: 14px; }
+
+  /* The filter hides cards with [hidden], which .media-card's display: flex would otherwise override */
+  [data-sortable] > [hidden],
+  [data-section][hidden] { display: none; }
+
+  /* Format of the copy (LP / CD): small dark badges in the cover's top-right corner */
+  .format-tags {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    display: flex;
+    gap: 4px;
+    pointer-events: none;
+  }
+  .format-tag {
+    padding: 1px 6px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    line-height: 1.5;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 4px;
+    backdrop-filter: blur(4px);
+  }
+
   .edition-pill {
     font-size: 0.75rem;
     font-weight: 600;
@@ -260,6 +311,17 @@ const sortData = (v: Vinyl) => ({ 'data-artist': v.artist, 'data-album': v.album
   }
   .sleeve-card:hover .sleeve-disc { transform: translateX(8%) rotate(40deg); }
 
+  /* Wanted CDs: a smaller, silver disc instead of the black record */
+  .sleeve-card.cd .sleeve-disc {
+    top: 10%;
+    bottom: 10%;
+    left: 22%;
+    width: 78%;
+    background:
+      radial-gradient(circle, transparent 0 8%, rgba(255, 255, 255, 0.9) 9% 15%, transparent 16%),
+      conic-gradient(from 30deg, #d9dde3, #b8f0ff, #e8e8f0, #ffd6f5, #d9dde3, #c9ffe0, #e8e8f0, #d9dde3);
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .sleeve-disc { transition: none; }
   }
@@ -278,12 +340,16 @@ const sortData = (v: Vinyl) => ({ 'data-artist': v.artist, 'data-album': v.album
   });
 
   // Sort: artist (the server order), year (newest first, grouped by decade) or genre (grouped).
-  // Every grid on the page is sorted the same way; the choice is remembered.
+  // Filter: all formats, vinyl only or CD only (an album owned in both shows in both).
+  // Every grid on the page is sorted and filtered the same way; both choices are remembered.
   type Mode = 'artist' | 'year' | 'genre';
-  const bar = document.getElementById('vinyl-sort');
+  type Format = 'all' | 'vinyl' | 'cd';
+  const bar = document.getElementById('music-controls');
   const grids = [...document.querySelectorAll<HTMLElement>('[data-sortable]')];
   const cards = grids.map(g => [...g.querySelectorAll<HTMLElement>(':scope > [data-artist]')]);
   const UNKNOWN = '—';
+  let mode: Mode = 'artist';
+  let format: Format = 'all';
 
   const byArtist = (a: HTMLElement, b: HTMLElement) =>
     (a.dataset.artist ?? '').localeCompare(b.dataset.artist ?? '') ||
@@ -300,16 +366,20 @@ const sortData = (v: Vinyl) => ({ 'data-artist': v.artist, 'data-album': v.album
     genre: (a, b) =>
       (a.dataset.genre || '~').localeCompare(b.dataset.genre || '~') || byArtist(a, b),
   };
+  const shown = (el: HTMLElement) =>
+    format === 'all' || (el.dataset.format ?? 'vinyl').split(' ').includes(format);
 
-  function sortBy(mode: Mode) {
+  function render() {
     grids.forEach((grid, i) => {
       grid.querySelectorAll(':scope > .sort-head').forEach(h => h.remove());
       const sorted = [...cards[i]].sort(compare[mode]);
+      const visible = sorted.filter(shown);
       const counts = new Map<string, number>();
-      sorted.forEach(c => { const g = groupOf[mode](c); if (g) counts.set(g, (counts.get(g) ?? 0) + 1); });
+      visible.forEach(c => { const g = groupOf[mode](c); if (g) counts.set(g, (counts.get(g) ?? 0) + 1); });
       let last: string | null = null;
       for (const card of sorted) {
-        const g = groupOf[mode](card);
+        card.hidden = !shown(card);
+        const g = card.hidden ? null : groupOf[mode](card);
         if (g && g !== last) {
           const head = document.createElement('div');
           head.className = 'sort-head';
@@ -320,25 +390,34 @@ const sortData = (v: Vinyl) => ({ 'data-artist': v.artist, 'data-album': v.album
         }
         grid.append(card);
       }
+      // A pre-order or wishlist section with nothing left to show disappears with its title
+      const section = grid.closest<HTMLElement>('[data-section]');
+      if (section) section.hidden = visible.length === 0;
     });
-    bar?.querySelectorAll<HTMLButtonElement>('[data-sort]').forEach(b => {
-      const on = b.dataset.sort === mode;
+    bar?.querySelectorAll<HTMLButtonElement>('[data-sort], [data-format]').forEach(b => {
+      const on = b.dataset.sort ? b.dataset.sort === mode : b.dataset.format === format;
       b.classList.toggle('active', on);
       b.setAttribute('aria-pressed', String(on));
     });
   }
 
+  const load = (key: string) => { try { return localStorage.getItem(key); } catch { return null; } };
+  const save = (key: string, value: string) => { try { localStorage.setItem(key, value); } catch {} };
+
   if (bar) {
     bar.hidden = false;
     bar.addEventListener('click', e => {
-      const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-sort]');
+      const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-sort], [data-format]');
       if (!btn) return;
-      const mode = btn.dataset.sort as Mode;
-      sortBy(mode);
-      try { localStorage.setItem('vinyl-sort', mode); } catch {}
+      if (btn.dataset.sort) save('music-sort', (mode = btn.dataset.sort as Mode));
+      else save('music-format', (format = btn.dataset.format as Format));
+      render();
     });
-    let saved: string | null = null;
-    try { saved = localStorage.getItem('vinyl-sort'); } catch {}
-    if (saved === 'year' || saved === 'genre') sortBy(saved);
+    // `vinyl-sort` is the key used before CDs joined the collection
+    const savedSort = load('music-sort') ?? load('vinyl-sort');
+    if (savedSort === 'year' || savedSort === 'genre') mode = savedSort;
+    const savedFormat = load('music-format');
+    if (bar.querySelector('[data-format]') && (savedFormat === 'vinyl' || savedFormat === 'cd')) format = savedFormat;
+    if (mode !== 'artist' || format !== 'all') render();
   }
 </script>

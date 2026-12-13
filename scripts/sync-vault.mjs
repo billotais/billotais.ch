@@ -165,16 +165,25 @@ const books = bookFiles
 writeFileSync("src/data/books.json", JSON.stringify(books, null, 2));
 console.log(`  Books: ${books.length} entries`);
 
-// ── Vinyls ────────────────────────────────────────────────────────────────────
-// Vault: Collections/Vinyls (was Concepts/Achats/Vinyls).
-const vinylDir = join(VAULT, "Collections/Vinyls");
-const vinylFiles = readCollection(vinylDir);
-const vinyls = vinylFiles
+// ── Music (vinyls + CDs) ─────────────────────────────────────────────────────
+// Vault: Collections/Music (notes have `type: music`, template Templates/Music.md).
+// `format` is a list: [vinyl], [cd] or [vinyl, cd] (one note per album, even if owned twice).
+// Notes without it are vinyls.
+const FORMATS = { vinyl: "vinyl", lp: "vinyl", record: "vinyl", cd: "cd" };
+function asFormats(val) {
+  const list = asArray(val)
+    .map((f) => FORMATS[String(f).toLowerCase().replace(/[^a-z]/g, "")])
+    .filter(Boolean);
+  return list.length ? [...new Set(list)].sort((a, b) => (a === "vinyl" ? -1 : b === "vinyl" ? 1 : 0)) : ["vinyl"];
+}
+const musicFiles = readCollection(join(VAULT, "Collections/Music"));
+const music = musicFiles
   .map((d) => ({
     slug: slug(d._filename),
     name: basename(d._filename, ".md"),
     artist: d.artist ?? null,
     album: d.album ?? null,
+    format: asFormats(d.format),
     year: asNumber(d.year),
     genre: d.genre ?? null,
     edition: d.edition ?? null,
@@ -185,8 +194,9 @@ const vinyls = vinylFiles
   }))
   .sort((a, b) => (b.personalRating ?? -1) - (a.personalRating ?? -1));
 
-writeFileSync("src/data/vinyls.json", JSON.stringify(vinyls, null, 2));
-console.log(`  Vinyls: ${vinyls.length} entries`);
+writeFileSync("src/data/music.json", JSON.stringify(music, null, 2));
+const countFormat = (f) => music.filter((m) => m.format.includes(f)).length;
+console.log(`  Music: ${music.length} entries (${countFormat("vinyl")} vinyl, ${countFormat("cd")} CD)`);
 
 // ── Races ─────────────────────────────────────────────────────────────────────
 function parseTime(str) {

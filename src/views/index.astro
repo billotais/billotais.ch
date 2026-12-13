@@ -8,7 +8,7 @@ import teas from "../data/teas.json";
 import tvshows from "../data/tvshows.json";
 import races from "../data/races.json";
 import routes from "../data/routes.json";
-import vinyls from "../data/vinyls.json";
+import music from "../data/music.json";
 import featured from "../data/featured.json";
 import { getLang, localePath, ui } from "../i18n";
 
@@ -25,15 +25,15 @@ const showPicks = (tvshows as Item[])
     .slice(0, 5);
 
 // Board games (two rows of five): hand-picked in src/data/featured.json (slugs, in order);
-// vinyls: the ones marked `favorite` in the vault. An empty selection falls back to a default one
+// music (vinyls and CDs): the albums marked `favorite` in the vault. An empty selection falls back to a default one
 const pick = (list: Item[], slugs: string[] | undefined, fallback: Item[], max = 5) => {
     const chosen = (slugs ?? []).map((s) => list.find((i) => i.slug === s && i.image)).filter((i): i is Item => !!i);
     return (chosen.length ? chosen : fallback.filter((i) => i.image)).slice(0, max);
 };
 
-const ownedVinyls = (vinyls as Item[]).filter((v) => v.status === "Owned");
+const ownedVinyls = (music as Item[]).filter((v) => v.status === "Owned");
 const vinylPicks = pick(
-    vinyls as Item[],
+    music as Item[],
     ownedVinyls.filter((v) => v.favorite).map((v) => v.slug),
     ownedVinyls,
     10,
@@ -278,10 +278,10 @@ const more = [
                     </span>
                 </a>
 
-                <a href={L("/collections/vinyls")} class="home-card">
+                <a href={L("/collections/music")} class="home-card">
                     <span class="home-card-head">
                         <span class="home-card-title">
-                            <Icon name="disc" /> {t.vinyls}
+                            <Icon name="disc" /> {t.music}
                         </span>
                         <span class="home-card-more">{t.viewAll} {ownedVinyls.length} →</span>
                     </span>
