@@ -26,7 +26,7 @@
     "year": 2021,
     "genre": "Soundtrack",
     "edition": "2026 Limited Edition",
-    "status": "Pre-Order",
+    "status": "Owned",
     "personalRating": null,
     "favorite": false,
     "image": "https://static.fnac-static.com/multimedia/Images/FR/NR/3b/30/31/20000827/1540-1/tsp20260306153221/Arcane-Season-1.jpg"
@@ -281,11 +281,11 @@
     ],
     "year": 2023,
     "genre": "Soundtrack",
-    "edition": null,
-    "status": "Wanted",
+    "edition": "Standard",
+    "status": "Pre-Order",
     "personalRating": null,
     "favorite": false,
-    "image": null
+    "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdna.artstation.com%2Fp%2Fassets%2Fimages%2Fimages%2F077%2F435%2F846%2Flarge%2Fmagdalena-katanska-bg3-front.jpg%3F1719435104&f=1&nofb=1&ipt=4374640dd519e40963817e6ea49f46b278b662740468efac1f4e421efa7dc74f&ipo=images"
   },
   {
     "slug": "lena-raine-celeste-soundtrack",
@@ -366,6 +366,22 @@
     "personalRating": null,
     "favorite": false,
     "image": "https://upload.wikimedia.org/wikipedia/en/f/fa/Linkin_Park%2C_The_Hunting_Party%2C_album_art_final.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+  },
+  {
+    "slug": "london-music-works-music-from-succession",
+    "name": "London Music Works - Music from Succession",
+    "artist": "London Music Works",
+    "album": "Music from Succession",
+    "format": [
+      "vinyl"
+    ],
+    "year": 2024,
+    "genre": "Soundtrack",
+    "edition": "Dark Green w/Blue",
+    "status": "Pre-Order",
+    "personalRating": null,
+    "favorite": false,
+    "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Frecordstore.co.uk%2Fcdn%2Fshop%2Ffiles%2Faecd45fd-d683-35e6-5ace-06c1d02b75cc.jpg%3Fv%3D1745968678%26width%3D1200&f=1&nofb=1&ipt=c36917f2a537dba246e3a91d2b3b79a027f3d9de79220e0bed40dafe6b432c90&ipo=images"
   },
   {
     "slug": "lorien-testard-clair-obscur",
@@ -810,7 +826,7 @@
     "year": 2021,
     "genre": "Comedy",
     "edition": "Alien Green Blob",
-    "status": "Wanted",
+    "status": "Pre-Order",
     "personalRating": null,
     "favorite": false,
     "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.genius.com%2Ff52ad93534e100ef948890526ee27876.1000x1000x1.png&f=1&nofb=1&ipt=7fb42bb75c59aa8cf30af049387125749a685cd30ae21f41464e658d2c702081&ipo=images"
