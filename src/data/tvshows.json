@@ -18,7 +18,7 @@
     "episodesWatched": 87,
     "episodesAired": 87,
     "watchStatus": "completed",
-    "lastWatchedAt": "2026-12-16T18:35:00.000Z",
+    "lastWatchedAt": "2026-12-18T17:49:00.000Z",
     "image": "https://image.tmdb.org/t/p/w300/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
     "traktUrl": "https://trakt.tv/shows/attack-on-titan",
     "imdbId": "tt2560140"
@@ -31,9 +31,9 @@
     "status": "returning series",
     "network": "Apple TV",
     "genres": [
-      "horror",
+      "drama",
       "comedy",
-      "drama"
+      "mystery"
     ],
     "runtime": 40,
     "certification": "TV-MA",
@@ -59,7 +59,7 @@
     ],
     "runtime": 25,
     "certification": null,
-    "onlineRating": 8,
+    "onlineRating": 7.9,
     "personalRating": 10,
     "episodesWatched": 40,
     "episodesAired": 40,
@@ -122,9 +122,9 @@
     "status": "returning series",
     "network": "Apple TV",
     "genres": [
-      "science-fiction",
+      "drama",
       "mystery",
-      "drama"
+      "science-fiction"
     ],
     "runtime": 50,
     "certification": "TV-MA",
@@ -146,9 +146,9 @@
     "status": "ended",
     "network": "Netflix",
     "genres": [
-      "adventure",
       "animation",
-      "action"
+      "action",
+      "science-fiction"
     ],
     "runtime": 40,
     "certification": "TV-14",
@@ -170,9 +170,9 @@
     "status": "ended",
     "network": "Sun TV",
     "genres": [
+      "animation",
       "science-fiction",
-      "mystery",
-      "fantasy"
+      "mystery"
     ],
     "runtime": 24,
     "certification": "TV-14",
@@ -182,7 +182,7 @@
     "episodesAired": 24,
     "watchStatus": "completed",
     "lastWatchedAt": "2024-09-07T12:29:52.000Z",
-    "image": "https://image.tmdb.org/t/p/w300/96R4bV7dB8ramaWceNKsxvJgCUd.jpg",
+    "image": "https://image.tmdb.org/t/p/w300/cBDp3fzX7HhoPxGvKjDrjIwYWJC.jpg",
     "traktUrl": "https://trakt.tv/shows/steins-gate",
     "imdbId": "tt1910272"
   },
@@ -371,6 +371,29 @@
     "imdbId": "tt4158110"
   },
   {
+    "slug": "mobland",
+    "title": "MobLand",
+    "year": 2025,
+    "overview": "",
+    "status": "returning series",
+    "network": "Paramount+",
+    "genres": [
+      "crime",
+      "drama"
+    ],
+    "runtime": 60,
+    "certification": "TV-MA",
+    "onlineRating": 8.7,
+    "personalRating": 9,
+    "episodesWatched": 20,
+    "episodesAired": 20,
+    "watchStatus": "completed",
+    "lastWatchedAt": "2026-12-22T20:23:00.000Z",
+    "image": "https://image.tmdb.org/t/p/w300/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+    "traktUrl": "https://trakt.tv/shows/mobland",
+    "imdbId": "tt31510819"
+  },
+  {
     "slug": "the-diplomat-2023",
     "title": "The Diplomat",
     "year": 2023,
@@ -425,9 +448,9 @@
     "status": "returning series",
     "network": "Prime Video",
     "genres": [
-      "horror",
       "mystery",
-      "drama"
+      "drama",
+      "science-fiction"
     ],
     "runtime": 50,
     "certification": "TV-MA",
@@ -449,8 +472,8 @@
     "status": "returning series",
     "network": "HBO",
     "genres": [
-      "comedy",
       "talk-show",
+      "comedy",
       "news"
     ],
     "runtime": 35,
@@ -475,7 +498,7 @@
     "genres": [
       "animation",
       "comedy",
-      "fantasy"
+      "science-fiction"
     ],
     "runtime": 20,
     "certification": "TV-MA",
@@ -531,7 +554,7 @@
     "episodesAired": 8,
     "watchStatus": "completed",
     "lastWatchedAt": "2026-07-10T18:23:00.000Z",
-    "image": "https://image.tmdb.org/t/p/w300/b8VtW6IEIyEWYdnJHx8bG8RdAak.jpg",
+    "image": "https://image.tmdb.org/t/p/w300/jjJZyBCDgyYylGdtctuqEYcO7Lc.jpg",
     "traktUrl": "https://trakt.tv/shows/star-city",
     "imdbId": "tt32140872"
   },
@@ -543,13 +566,13 @@
     "status": "returning series",
     "network": "Apple TV",
     "genres": [
-      "fantasy",
+      "drama",
       "science-fiction",
-      "drama"
+      "war"
     ],
     "runtime": 60,
     "certification": "TV-MA",
-    "onlineRating": 8.3,
+    "onlineRating": 8.2,
     "personalRating": 9,
     "episodesWatched": 50,
     "episodesAired": 50,
@@ -638,7 +661,7 @@
     "genres": [
       "animation",
       "comedy",
-      "fantasy"
+      "drama"
     ],
     "runtime": 25,
     "certification": "TV-MA",
@@ -661,7 +684,6 @@
     "network": "Apple TV",
     "genres": [
       "drama",
-      "fantasy",
       "science-fiction"
     ],
     "runtime": 50,
@@ -709,8 +731,7 @@
     "network": "Netflix",
     "genres": [
       "mystery",
-      "drama",
-      "horror"
+      "drama"
     ],
     "runtime": 60,
     "certification": "TV-MA",
@@ -829,7 +850,7 @@
     ],
     "runtime": 35,
     "certification": "TV-MA",
-    "onlineRating": 8.5,
+    "onlineRating": 8.6,
     "personalRating": 9,
     "episodesWatched": 120,
     "episodesAired": 120,
@@ -892,9 +913,9 @@
     "status": "ended",
     "network": "Disney+",
     "genres": [
+      "science-fiction",
       "action",
-      "adventure",
-      "fantasy"
+      "war"
     ],
     "runtime": 50,
     "certification": "TV-14",
@@ -916,9 +937,9 @@
     "status": "returning series",
     "network": "Netflix",
     "genres": [
+      "science-fiction",
       "drama",
-      "fantasy",
-      "science-fiction"
+      "mystery"
     ],
     "runtime": 60,
     "certification": "TV-MA",
@@ -940,9 +961,9 @@
     "status": "canceled",
     "network": "BS11",
     "genres": [
-      "anime",
+      "adventure",
       "mystery",
-      "adventure"
+      "science-fiction"
     ],
     "runtime": 24,
     "certification": "TV-MA",
@@ -965,7 +986,6 @@
     "network": "FX",
     "genres": [
       "comedy",
-      "fantasy",
       "science-fiction"
     ],
     "runtime": 25,
@@ -1179,7 +1199,7 @@
     "genres": [
       "mystery",
       "drama",
-      "thriller"
+      "science-fiction"
     ],
     "runtime": 55,
     "certification": "TV-MA",
@@ -1201,8 +1221,8 @@
     "status": "canceled",
     "network": "HBO",
     "genres": [
-      "western",
-      "science-fiction"
+      "science-fiction",
+      "western"
     ],
     "runtime": 60,
     "certification": "TV-MA",
@@ -1281,7 +1301,7 @@
     "episodesAired": 65,
     "watchStatus": "completed",
     "lastWatchedAt": "2022-02-12T11:06:35.000Z",
-    "image": "https://image.tmdb.org/t/p/w300/cdd78fGdaA3EbK2ToZRWcaaB1fx.jpg",
+    "image": "https://image.tmdb.org/t/p/w300/6Ecu06wevXEzXS2omlnvcoExmxo.jpg",
     "traktUrl": "https://trakt.tv/shows/veep",
     "imdbId": "tt1759761"
   },
@@ -1365,8 +1385,8 @@
     "network": "Disney+",
     "genres": [
       "action",
-      "adventure",
-      "science-fiction"
+      "science-fiction",
+      "animation"
     ],
     "runtime": 20,
     "certification": "TV-PG",
@@ -1478,9 +1498,9 @@
     "status": "ended",
     "network": "HBO",
     "genres": [
-      "fantasy",
-      "drama",
-      "action"
+      "action",
+      "adventure",
+      "drama"
     ],
     "runtime": 55,
     "certification": "TV-MA",
@@ -1524,8 +1544,8 @@
     "status": "ended",
     "network": "BBC One",
     "genres": [
-      "drama",
       "crime",
+      "drama",
       "mystery"
     ],
     "runtime": 90,
@@ -1574,7 +1594,7 @@
     "genres": [
       "action",
       "adventure",
-      "fantasy"
+      "animation"
     ],
     "runtime": 24,
     "certification": "TV-Y7",
@@ -1589,6 +1609,54 @@
     "imdbId": "tt0417299"
   },
   {
+    "slug": "the-night-manager",
+    "title": "The Night Manager",
+    "year": 2016,
+    "overview": "",
+    "status": "returning series",
+    "network": "BBC One",
+    "genres": [
+      "drama",
+      "mystery",
+      "crime"
+    ],
+    "runtime": 60,
+    "certification": "TV-MA",
+    "onlineRating": 7.9,
+    "personalRating": 8,
+    "episodesWatched": 6,
+    "episodesAired": 12,
+    "watchStatus": "watching",
+    "lastWatchedAt": "2026-12-13T14:04:00.000Z",
+    "image": "https://image.tmdb.org/t/p/w300/1MccRnw41qQjREuZkovqP2UX1i3.jpg",
+    "traktUrl": "https://trakt.tv/shows/the-night-manager",
+    "imdbId": "tt1399664"
+  },
+  {
+    "slug": "the-gentlemen",
+    "title": "The Gentlemen",
+    "year": 2024,
+    "overview": "",
+    "status": "returning series",
+    "network": "Netflix",
+    "genres": [
+      "comedy",
+      "crime",
+      "drama"
+    ],
+    "runtime": 50,
+    "certification": "TV-MA",
+    "onlineRating": 8.4,
+    "personalRating": 8,
+    "episodesWatched": 16,
+    "episodesAired": 16,
+    "watchStatus": "completed",
+    "lastWatchedAt": "2026-12-01T17:44:00.000Z",
+    "image": "https://image.tmdb.org/t/p/w300/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
+    "traktUrl": "https://trakt.tv/shows/the-gentlemen",
+    "imdbId": "tt13210838"
+  },
+  {
     "slug": "dark-matter-2024",
     "title": "Dark Matter",
     "year": 2024,
@@ -1596,7 +1664,6 @@
     "status": "returning series",
     "network": "Apple TV",
     "genres": [
-      "fantasy",
       "science-fiction",
       "drama"
     ],
@@ -1620,7 +1687,6 @@
     "status": "ended",
     "network": "Disney+",
     "genres": [
-      "fantasy",
       "science-fiction",
       "drama"
     ],
@@ -1644,9 +1710,9 @@
     "status": "returning series",
     "network": "HBO",
     "genres": [
-      "science-fiction",
-      "fantasy",
-      "mystery"
+      "drama",
+      "mystery",
+      "science-fiction"
     ],
     "runtime": 55,
     "certification": "TV-MA",
@@ -1668,8 +1734,8 @@
     "status": "returning series",
     "network": "Apple TV",
     "genres": [
-      "drama",
       "crime",
+      "drama",
       "mystery"
     ],
     "runtime": 50,
@@ -1692,7 +1758,6 @@
     "status": "returning series",
     "network": "Hulu",
     "genres": [
-      "thriller",
       "drama",
       "crime"
     ],
@@ -1718,7 +1783,7 @@
     "genres": [
       "drama",
       "war",
-      "fantasy"
+      "science-fiction"
     ],
     "runtime": 60,
     "certification": "TV-MA",
@@ -1854,9 +1919,9 @@
     "status": "returning series",
     "network": "HBO",
     "genres": [
-      "drama",
       "action",
-      "adventure"
+      "adventure",
+      "drama"
     ],
     "runtime": 62,
     "certification": "TV-MA",
@@ -1995,8 +2060,8 @@
     "status": "returning series",
     "network": "Disney+",
     "genres": [
-      "superhero",
       "drama",
+      "action",
       "crime"
     ],
     "runtime": 53,
@@ -2068,8 +2133,8 @@
     "network": "HBO",
     "genres": [
       "drama",
-      "fantasy",
-      "science-fiction"
+      "science-fiction",
+      "action"
     ],
     "runtime": 35,
     "certification": "TV-MA",
@@ -2137,9 +2202,8 @@
     "status": "returning series",
     "network": "HBO",
     "genres": [
-      "mystery",
       "drama",
-      "horror"
+      "mystery"
     ],
     "runtime": 60,
     "certification": "TV-MA",
@@ -2184,9 +2248,8 @@
     "status": "returning series",
     "network": "Netflix",
     "genres": [
-      "thriller",
-      "mystery",
-      "drama"
+      "drama",
+      "mystery"
     ],
     "runtime": 50,
     "certification": "TV-MA",
@@ -2233,8 +2296,8 @@
     "network": "Netflix",
     "genres": [
       "drama",
-      "mystery",
-      "fantasy"
+      "fantasy",
+      "horror"
     ],
     "runtime": 65,
     "certification": "TV-MA",
@@ -2257,8 +2320,8 @@
     "network": "HBO Max",
     "genres": [
       "action",
-      "adventure",
-      "superhero"
+      "science-fiction",
+      "comedy"
     ],
     "runtime": 45,
     "certification": "TV-MA",
@@ -2281,8 +2344,7 @@
     "network": "Apple TV",
     "genres": [
       "science-fiction",
-      "drama",
-      "fantasy"
+      "drama"
     ],
     "runtime": 55,
     "certification": "TV-MA",
@@ -2588,9 +2650,9 @@
     "status": "ended",
     "network": "AT-X",
     "genres": [
+      "animation",
       "action",
-      "fantasy",
-      "science-fiction"
+      "drama"
     ],
     "runtime": 24,
     "certification": "TV-14",
@@ -2633,12 +2695,12 @@
     "title": "Chainsaw Man",
     "year": 2022,
     "overview": "",
-    "status": "canceled",
+    "status": "returning series",
     "network": "TSC",
     "genres": [
-      "anime",
+      "animation",
       "action",
-      "adventure"
+      "science-fiction"
     ],
     "runtime": 24,
     "certification": null,
@@ -2757,7 +2819,7 @@
     "network": "Disney XD",
     "genres": [
       "animation",
-      "comedy",
+      "action",
       "mystery"
     ],
     "runtime": 22,
@@ -2820,30 +2882,6 @@
     "imdbId": "tt7745956"
   },
   {
-    "slug": "the-gentlemen",
-    "title": "The Gentlemen",
-    "year": 2024,
-    "overview": "",
-    "status": "returning series",
-    "network": "Netflix",
-    "genres": [
-      "comedy",
-      "crime",
-      "drama"
-    ],
-    "runtime": 50,
-    "certification": "TV-MA",
-    "onlineRating": 8.4,
-    "personalRating": 8,
-    "episodesWatched": 8,
-    "episodesAired": 16,
-    "watchStatus": "dropped",
-    "lastWatchedAt": "2024-04-03T12:48:00.000Z",
-    "image": "https://image.tmdb.org/t/p/w300/2l0gBLpjcWo4ivmbHUhFIw3KGDn.jpg",
-    "traktUrl": "https://trakt.tv/shows/the-gentlemen",
-    "imdbId": "tt13210838"
-  },
-  {
     "slug": "archer",
     "title": "Archer",
     "year": 2009,
@@ -2899,9 +2937,9 @@
     "status": "ended",
     "network": "Disney+",
     "genres": [
-      "fantasy",
+      "drama",
       "science-fiction",
-      "drama"
+      "superhero"
     ],
     "runtime": 50,
     "certification": "TV-14",
@@ -3018,7 +3056,6 @@
     "status": "ended",
     "network": "Disney+",
     "genres": [
-      "fantasy",
       "science-fiction",
       "action"
     ],
@@ -3227,9 +3264,8 @@
     "status": "ended",
     "network": "HBO",
     "genres": [
-      "drama",
-      "fantasy",
-      "science-fiction"
+      "science-fiction",
+      "drama"
     ],
     "runtime": 59,
     "certification": "TV-MA",
@@ -3252,8 +3288,8 @@
     "network": "STARZ",
     "genres": [
       "drama",
-      "mystery",
-      "fantasy"
+      "fantasy",
+      "mystery"
     ],
     "runtime": 60,
     "certification": "TV-MA",
@@ -3338,6 +3374,30 @@
     "imdbId": "tt2930604"
   },
   {
+    "slug": "chilling-adventures-of-sabrina",
+    "title": "Chilling Adventures of Sabrina",
+    "year": 2018,
+    "overview": "",
+    "status": "ended",
+    "network": "Netflix",
+    "genres": [
+      "mystery",
+      "science-fiction",
+      "drama"
+    ],
+    "runtime": 60,
+    "certification": "TV-14",
+    "onlineRating": 7.5,
+    "personalRating": 8,
+    "episodesWatched": 36,
+    "episodesAired": 36,
+    "watchStatus": "completed",
+    "lastWatchedAt": "2020-12-30T23:00:00.000Z",
+    "image": "https://image.tmdb.org/t/p/w300/yxMpoHO0CXP5o9gB7IfsciilQS4.jpg",
+    "traktUrl": "https://trakt.tv/shows/chilling-adventures-of-sabrina",
+    "imdbId": "tt7569592"
+  },
+  {
     "slug": "the-queen-s-gambit",
     "title": "The Queen's Gambit",
     "year": 2020,
@@ -3358,6 +3418,29 @@
     "image": "https://image.tmdb.org/t/p/w300/zU0htwkhNvBQdVSIKB9s6hgVeFK.jpg",
     "traktUrl": "https://trakt.tv/shows/the-queen-s-gambit",
     "imdbId": "tt10048342"
+  },
+  {
+    "slug": "dirty-money-2018",
+    "title": "Dirty Money",
+    "year": 2018,
+    "overview": "",
+    "status": "ended",
+    "network": "Netflix",
+    "genres": [
+      "documentary",
+      "crime"
+    ],
+    "runtime": 50,
+    "certification": "TV-14",
+    "onlineRating": 7.5,
+    "personalRating": 8,
+    "episodesWatched": 12,
+    "episodesAired": 12,
+    "watchStatus": "completed",
+    "lastWatchedAt": "2020-03-10T23:00:00.000Z",
+    "image": "https://image.tmdb.org/t/p/w300/hAnNeIPSzV0a8jxE3nkEdCtYWp8.jpg",
+    "traktUrl": "https://trakt.tv/shows/dirty-money-2018",
+    "imdbId": "tt7889220"
   },
   {
     "slug": "crystal-lake",
@@ -3541,7 +3624,7 @@
     "onlineRating": 8.8,
     "personalRating": 7,
     "episodesWatched": 10,
-    "episodesAired": 17,
+    "episodesAired": 18,
     "watchStatus": "new_episodes",
     "lastWatchedAt": "2026-05-02T16:33:00.000Z",
     "image": "https://image.tmdb.org/t/p/w300/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
@@ -3626,8 +3709,8 @@
     "network": "Prime Video",
     "genres": [
       "action",
-      "adventure",
-      "fantasy"
+      "science-fiction",
+      "drama"
     ],
     "runtime": 55,
     "certification": "TV-MA",
@@ -3696,16 +3779,16 @@
     "status": "returning series",
     "network": "YBC",
     "genres": [
-      "anime",
       "drama",
-      "history"
+      "history",
+      "mystery"
     ],
     "runtime": 23,
     "certification": "TV-14",
     "onlineRating": 9,
     "personalRating": 7,
     "episodesWatched": 31,
-    "episodesAired": 59,
+    "episodesAired": 60,
     "watchStatus": "dropped",
     "lastWatchedAt": "2026-01-01T00:00:00.000Z",
     "image": "https://image.tmdb.org/t/p/w300/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
@@ -3773,7 +3856,7 @@
     ],
     "runtime": 25,
     "certification": "TV-MA",
-    "onlineRating": 8.3,
+    "onlineRating": 8.4,
     "personalRating": 7,
     "episodesWatched": 66,
     "episodesAired": 85,
@@ -3887,9 +3970,9 @@
     "status": "returning series",
     "network": "Prime Video",
     "genres": [
-      "fantasy",
       "action",
-      "adventure"
+      "adventure",
+      "drama"
     ],
     "runtime": 70,
     "certification": "TV-14",
@@ -3911,9 +3994,9 @@
     "status": "canceled",
     "network": "TV Tokyo",
     "genres": [
-      "anime",
       "action",
-      "drama"
+      "drama",
+      "science-fiction"
     ],
     "runtime": 25,
     "certification": "TV-14",
@@ -4174,8 +4257,8 @@
     "network": "Prime Video",
     "genres": [
       "animation",
-      "fantasy",
-      "science-fiction"
+      "science-fiction",
+      "action"
     ],
     "runtime": 25,
     "certification": "TV-MA",
@@ -4245,7 +4328,7 @@
     "genres": [
       "animation",
       "action",
-      "adventure"
+      "science-fiction"
     ],
     "runtime": 35,
     "certification": "TV-14",
@@ -4435,7 +4518,7 @@
     "genres": [
       "action",
       "adventure",
-      "anime"
+      "drama"
     ],
     "runtime": 25,
     "certification": "TV-14",
@@ -4457,9 +4540,9 @@
     "status": "ended",
     "network": "Disney Channel",
     "genres": [
-      "comedy",
-      "fantasy",
-      "adventure"
+      "animation",
+      "action",
+      "comedy"
     ],
     "runtime": 25,
     "certification": "TV-Y7",
@@ -4570,6 +4653,30 @@
     "imdbId": "tt0455275"
   },
   {
+    "slug": "bodies-2023",
+    "title": "Bodies",
+    "year": 2023,
+    "overview": "",
+    "status": "ended",
+    "network": "Netflix",
+    "genres": [
+      "crime",
+      "mystery",
+      "fantasy"
+    ],
+    "runtime": 55,
+    "certification": "TV-MA",
+    "onlineRating": 7.5,
+    "personalRating": 7,
+    "episodesWatched": 8,
+    "episodesAired": 8,
+    "watchStatus": "completed",
+    "lastWatchedAt": "2023-10-18T22:00:00.000Z",
+    "image": "https://image.tmdb.org/t/p/w300/qWX71nLvoLsBNPEjddZMC75lq6I.jpg",
+    "traktUrl": "https://trakt.tv/shows/bodies-2023",
+    "imdbId": "tt18347622"
+  },
+  {
     "slug": "only-murders-in-the-building",
     "title": "Only Murders in the Building",
     "year": 2021,
@@ -4586,7 +4693,7 @@
     "onlineRating": 8,
     "personalRating": 7,
     "episodesWatched": 30,
-    "episodesAired": 54,
+    "episodesAired": 55,
     "watchStatus": "dropped",
     "lastWatchedAt": "2023-10-04T18:18:28.000Z",
     "image": "https://image.tmdb.org/t/p/w300/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
@@ -4657,7 +4764,7 @@
     "episodesAired": 18,
     "watchStatus": "completed",
     "lastWatchedAt": "2023-06-11T17:52:22.000Z",
-    "image": "https://image.tmdb.org/t/p/w300/hbAH3WlLpeAxJ06xpF4Uwg9j7kr.jpg",
+    "image": "https://image.tmdb.org/t/p/w300/uMtT2KyxQe4BPdDCVbjFU8i7vmu.jpg",
     "traktUrl": "https://trakt.tv/shows/vice-principals",
     "imdbId": "tt3766376"
   },
@@ -4718,7 +4825,6 @@
     "network": "Prime Video",
     "genres": [
       "science-fiction",
-      "fantasy",
       "drama"
     ],
     "runtime": 63,
@@ -4765,8 +4871,8 @@
     "status": "canceled",
     "network": "Disney+",
     "genres": [
-      "fantasy",
       "science-fiction",
+      "mystery",
       "action"
     ],
     "runtime": 50,
@@ -4910,7 +5016,7 @@
     ],
     "runtime": 22,
     "certification": "TV-14",
-    "onlineRating": 7.3,
+    "onlineRating": 7.2,
     "personalRating": 7,
     "episodesWatched": 42,
     "episodesAired": 42,
@@ -5065,9 +5171,9 @@
     "status": "ended",
     "network": "Disney+",
     "genres": [
-      "fantasy",
       "science-fiction",
-      "mystery"
+      "mystery",
+      "drama"
     ],
     "runtime": 41,
     "certification": "TV-14",
@@ -5353,9 +5459,9 @@
     "status": "returning series",
     "network": "Netflix",
     "genres": [
-      "drama",
       "action",
-      "adventure"
+      "adventure",
+      "drama"
     ],
     "runtime": 55,
     "certification": "TV-MA",
@@ -5377,9 +5483,9 @@
     "status": "canceled",
     "network": "Netflix",
     "genres": [
-      "fantasy",
-      "drama",
-      "action"
+      "action",
+      "adventure",
+      "drama"
     ],
     "runtime": 52,
     "certification": "TV-14",
@@ -5569,9 +5675,8 @@
     "status": "canceled",
     "network": "Disney+",
     "genres": [
-      "fantasy",
-      "science-fiction",
-      "action"
+      "action",
+      "science-fiction"
     ],
     "runtime": 50,
     "certification": "TV-14",
@@ -5593,8 +5698,8 @@
     "status": "ended",
     "network": "Antena 3",
     "genres": [
-      "drama",
-      "crime"
+      "crime",
+      "drama"
     ],
     "runtime": 60,
     "certification": "TV-MA",
@@ -5616,9 +5721,9 @@
     "status": "ended",
     "network": "Netflix",
     "genres": [
-      "science-fiction",
       "action",
-      "adventure"
+      "adventure",
+      "drama"
     ],
     "runtime": 56,
     "certification": "TV-Y7",
@@ -5832,8 +5937,8 @@
     "network": "Disney+",
     "genres": [
       "comedy",
-      "superhero",
-      "fantasy"
+      "science-fiction",
+      "superhero"
     ],
     "runtime": 35,
     "certification": "TV-14",
@@ -5848,53 +5953,6 @@
     "imdbId": "tt10857160"
   },
   {
-    "slug": "the-night-manager",
-    "title": "The Night Manager",
-    "year": 2016,
-    "overview": "",
-    "status": "returning series",
-    "network": "BBC One",
-    "genres": [
-      "drama",
-      "mystery",
-      "crime"
-    ],
-    "runtime": 60,
-    "certification": "TV-MA",
-    "onlineRating": 7.9,
-    "personalRating": null,
-    "episodesWatched": 6,
-    "episodesAired": 12,
-    "watchStatus": "watching",
-    "lastWatchedAt": "2026-12-13T14:04:00.000Z",
-    "image": "https://image.tmdb.org/t/p/w300/1MccRnw41qQjREuZkovqP2UX1i3.jpg",
-    "traktUrl": "https://trakt.tv/shows/the-night-manager",
-    "imdbId": "tt1399664"
-  },
-  {
-    "slug": "mobland",
-    "title": "MobLand",
-    "year": 2025,
-    "overview": "",
-    "status": "returning series",
-    "network": "Paramount+",
-    "genres": [
-      "drama",
-      "crime"
-    ],
-    "runtime": 60,
-    "certification": "TV-MA",
-    "onlineRating": 8.7,
-    "personalRating": null,
-    "episodesWatched": 10,
-    "episodesAired": 20,
-    "watchStatus": "watching",
-    "lastWatchedAt": "2026-11-19T09:06:00.000Z",
-    "image": "https://image.tmdb.org/t/p/w300/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-    "traktUrl": "https://trakt.tv/shows/mobland",
-    "imdbId": "tt31510819"
-  },
-  {
     "slug": "devs",
     "title": "Devs",
     "year": 2020,
@@ -5902,9 +5960,9 @@
     "status": "ended",
     "network": "Hulu",
     "genres": [
+      "science-fiction",
       "drama",
-      "fantasy",
-      "science-fiction"
+      "mystery"
     ],
     "runtime": 52,
     "certification": "TV-MA",
@@ -5996,7 +6054,7 @@
     "status": "canceled",
     "network": "MGM+",
     "genres": [
-      "superhero",
+      "drama",
       "mystery",
       "crime"
     ],
@@ -6158,8 +6216,8 @@
     "status": "ended",
     "network": "Netflix",
     "genres": [
-      "fantasy",
-      "drama"
+      "drama",
+      "fantasy"
     ],
     "runtime": 54,
     "certification": "TV-MA",
@@ -6205,9 +6263,9 @@
     "status": "returning series",
     "network": "ABEMA Anime",
     "genres": [
+      "animation",
       "comedy",
-      "drama",
-      "anime"
+      "drama"
     ],
     "runtime": 24,
     "certification": "TV-14",
@@ -6370,7 +6428,7 @@
     "network": "Netflix",
     "genres": [
       "action",
-      "adventure",
+      "science-fiction",
       "drama"
     ],
     "runtime": 60,
@@ -6441,9 +6499,9 @@
     "status": "returning series",
     "network": "Disney+",
     "genres": [
-      "fantasy",
       "science-fiction",
-      "action"
+      "action",
+      "drama"
     ],
     "runtime": 45,
     "certification": "TV-14",
@@ -6513,9 +6571,9 @@
     "status": "returning series",
     "network": "Disney+",
     "genres": [
-      "fantasy",
+      "animation",
       "science-fiction",
-      "anime"
+      "action"
     ],
     "runtime": 18,
     "certification": "TV-PG",
@@ -6680,8 +6738,8 @@
     "network": "Disney+",
     "genres": [
       "action",
-      "adventure",
-      "superhero"
+      "science-fiction",
+      "drama"
     ],
     "runtime": 55,
     "certification": "TV-14",
@@ -6735,7 +6793,7 @@
     "personalRating": null,
     "episodesWatched": 10,
     "episodesAired": 20,
-    "watchStatus": "new_episodes",
+    "watchStatus": "dropped",
     "lastWatchedAt": "2022-09-13T08:29:00.000Z",
     "image": "https://image.tmdb.org/t/p/w300/v3JuB15WybKmxDeT1hWdK3j6eSJ.jpg",
     "traktUrl": "https://trakt.tv/shows/cyberpunk-edgerunners",
@@ -6779,10 +6837,10 @@
     "certification": "TV-14",
     "onlineRating": 8.5,
     "personalRating": null,
-    "episodesWatched": 31,
+    "episodesWatched": 33,
     "episodesAired": 92,
     "watchStatus": "dropped",
-    "lastWatchedAt": "2022-08-06T14:49:46.000Z",
+    "lastWatchedAt": "2022-08-06T14:49:00.000Z",
     "image": "https://image.tmdb.org/t/p/w300/5jOedTeytYzlJZwU66MFjmLHhHX.jpg",
     "traktUrl": "https://trakt.tv/shows/mad-men",
     "imdbId": "tt0804503"
@@ -6843,9 +6901,9 @@
     "status": "canceled",
     "network": "Disney+",
     "genres": [
+      "science-fiction",
       "action",
-      "fantasy",
-      "science-fiction"
+      "comedy"
     ],
     "runtime": 50,
     "certification": "TV-14",
@@ -6874,10 +6932,10 @@
     "certification": "TV-MA",
     "onlineRating": 8.4,
     "personalRating": null,
-    "episodesWatched": 25,
+    "episodesWatched": 27,
     "episodesAired": 39,
     "watchStatus": "dropped",
-    "lastWatchedAt": "2022-05-14T16:15:57.000Z",
+    "lastWatchedAt": "2022-05-14T16:15:00.000Z",
     "image": "https://image.tmdb.org/t/p/w300/pbV2eLnKSIm1epSZt473UYfqaeZ.jpg",
     "traktUrl": "https://trakt.tv/shows/hannibal",
     "imdbId": "tt2243973"
@@ -6960,7 +7018,6 @@
     "network": "BBC America",
     "genres": [
       "drama",
-      "fantasy",
       "science-fiction"
     ],
     "runtime": 45,
@@ -6983,9 +7040,9 @@
     "status": "ended",
     "network": "Netflix",
     "genres": [
+      "science-fiction",
       "drama",
-      "fantasy",
-      "science-fiction"
+      "superhero"
     ],
     "runtime": 50,
     "certification": "TV-MA",
@@ -7007,9 +7064,9 @@
     "status": "ended",
     "network": "Disney+",
     "genres": [
-      "action",
-      "adventure",
-      "drama"
+      "drama",
+      "comedy",
+      "action"
     ],
     "runtime": 50,
     "certification": "TV-14",
@@ -7055,9 +7112,9 @@
     "status": "ended",
     "network": "Hulu",
     "genres": [
+      "adventure",
       "animation",
-      "comedy",
-      "science-fiction"
+      "comedy"
     ],
     "runtime": 20,
     "certification": "TV-14",
@@ -7134,7 +7191,7 @@
     "episodesAired": 250,
     "watchStatus": "dropped",
     "lastWatchedAt": "2021-11-20T22:49:40.000Z",
-    "image": "https://image.tmdb.org/t/p/w300/k5Qg5rgPoKdh3yTJJrLtyoyYGwC.jpg",
+    "image": "https://image.tmdb.org/t/p/w300/klL4yhwiU8aF4AuF5dCfJA9sRnS.jpg",
     "traktUrl": "https://trakt.tv/shows/modern-family",
     "imdbId": "tt1442437"
   },
@@ -7174,7 +7231,7 @@
     ],
     "runtime": 45,
     "certification": "TV-14",
-    "onlineRating": 8,
+    "onlineRating": 7.9,
     "personalRating": null,
     "episodesWatched": 42,
     "episodesAired": 90,
@@ -7183,28 +7240,6 @@
     "image": "https://image.tmdb.org/t/p/w300/bJs8Y6T88NcgksxA8UaVl4YX8p8.jpg",
     "traktUrl": "https://trakt.tv/shows/how-to-get-away-with-murder",
     "imdbId": "tt3205802"
-  },
-  {
-    "slug": "the-big-bang-theory",
-    "title": "The Big Bang Theory",
-    "year": 2007,
-    "overview": "",
-    "status": "ended",
-    "network": "CBS",
-    "genres": [
-      "comedy"
-    ],
-    "runtime": 22,
-    "certification": "TV-14",
-    "onlineRating": 7.9,
-    "personalRating": null,
-    "episodesWatched": 185,
-    "episodesAired": 279,
-    "watchStatus": "dropped",
-    "lastWatchedAt": "2021-11-20T22:47:44.000Z",
-    "image": "https://image.tmdb.org/t/p/w300/euKFiO5M125rpngFRBbSW83beeI.jpg",
-    "traktUrl": "https://trakt.tv/shows/the-big-bang-theory",
-    "imdbId": "tt0898266"
   },
   {
     "slug": "arrow",
@@ -7284,9 +7319,9 @@
     "status": "ended",
     "network": "The CW",
     "genres": [
-      "drama",
-      "science-fiction",
-      "action"
+      "action",
+      "adventure",
+      "drama"
     ],
     "runtime": 42,
     "certification": "TV-14",
@@ -7299,6 +7334,28 @@
     "image": "https://image.tmdb.org/t/p/w300/wHIMMLFsk32wIzDmawWkYVbxFCS.jpg",
     "traktUrl": "https://trakt.tv/shows/the-100",
     "imdbId": "tt2661044"
+  },
+  {
+    "slug": "the-big-bang-theory",
+    "title": "The Big Bang Theory",
+    "year": 2007,
+    "overview": "",
+    "status": "ended",
+    "network": "CBS",
+    "genres": [
+      "comedy"
+    ],
+    "runtime": 22,
+    "certification": "TV-14",
+    "onlineRating": 7.9,
+    "personalRating": null,
+    "episodesWatched": 188,
+    "episodesAired": 279,
+    "watchStatus": "dropped",
+    "lastWatchedAt": "2021-11-20T22:47:00.000Z",
+    "image": "https://image.tmdb.org/t/p/w300/euKFiO5M125rpngFRBbSW83beeI.jpg",
+    "traktUrl": "https://trakt.tv/shows/the-big-bang-theory",
+    "imdbId": "tt0898266"
   },
   {
     "slug": "the-strain",
@@ -7356,8 +7413,8 @@
     "status": "returning series",
     "network": "Apple TV",
     "genres": [
-      "comedy",
-      "drama"
+      "drama",
+      "comedy"
     ],
     "runtime": 45,
     "certification": "TV-MA",
@@ -7394,6 +7451,30 @@
     "imdbId": "tt7203552"
   },
   {
+    "slug": "csi-ny",
+    "title": "CSI: NY",
+    "year": 2004,
+    "overview": "",
+    "status": "canceled",
+    "network": "CBS",
+    "genres": [
+      "drama",
+      "mystery",
+      "crime"
+    ],
+    "runtime": 42,
+    "certification": "TV-14",
+    "onlineRating": 7.2,
+    "personalRating": null,
+    "episodesWatched": 2,
+    "episodesAired": 197,
+    "watchStatus": "dropped",
+    "lastWatchedAt": "2021-11-03T16:53:00.000Z",
+    "image": "https://image.tmdb.org/t/p/w300/4TGV4Bb3OPay4cHkQRlfwghv3vC.jpg",
+    "traktUrl": "https://trakt.tv/shows/csi-ny",
+    "imdbId": "tt0395843"
+  },
+  {
     "slug": "timeless-2016",
     "title": "Timeless",
     "year": 2016,
@@ -7401,9 +7482,9 @@
     "status": "ended",
     "network": "NBC",
     "genres": [
-      "adventure",
+      "drama",
       "action",
-      "drama"
+      "science-fiction"
     ],
     "runtime": 43,
     "certification": "TV-PG",
@@ -7496,8 +7577,8 @@
     "network": "Netflix",
     "genres": [
       "action",
-      "adventure",
-      "family"
+      "family",
+      "comedy"
     ],
     "runtime": 52,
     "certification": "TV-PG",

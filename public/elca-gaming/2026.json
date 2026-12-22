@@ -174,5 +174,16 @@
       "Sophia": "present",
       "Annie": "present"
     }
+  },
+  {
+    "date": "2026-12-22",
+    "game": "Bunny Kingdom",
+    "url": "https://boardgamegeek.com/boardgame/184921/bunny-kingdom",
+    "complexity": 2.94,
+    "players": {
+      "Loïs": "winner",
+      "André": "present",
+      "Sophia": "present"
+    }
   }
 ]

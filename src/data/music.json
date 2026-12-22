@@ -10,7 +10,7 @@
     "year": 2025,
     "genre": "J-Pop",
     "edition": "Standard",
-    "status": "Pre-Order",
+    "status": "Owned",
     "personalRating": null,
     "favorite": false,
     "image": "https://blob.cede.ch/catalog/19067000/19067869_1_92.jpg?v=12"
@@ -282,7 +282,7 @@
     "year": 2023,
     "genre": "Soundtrack",
     "edition": "Standard",
-    "status": "Pre-Order",
+    "status": "Owned",
     "personalRating": null,
     "favorite": false,
     "image": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fcdna.artstation.com%2Fp%2Fassets%2Fimages%2Fimages%2F077%2F435%2F846%2Flarge%2Fmagdalena-katanska-bg3-front.jpg%3F1719435104&f=1&nofb=1&ipt=4374640dd519e40963817e6ea49f46b278b662740468efac1f4e421efa7dc74f&ipo=images"
@@ -670,6 +670,22 @@
     "personalRating": null,
     "favorite": false,
     "image": "https://images.thalia.media/07/-/b37af6fb3de04598a0dd556db18efb7c/artifact-cd-parov-stelar.jpeg"
+  },
+  {
+    "slug": "ramin-djawadi-westworld-season-1-ost",
+    "name": "Ramin Djawadi - Westworld Season 1 OST",
+    "artist": "Ramin Djawadi",
+    "album": "Westworld Season 1 OST",
+    "format": [
+      "vinyl"
+    ],
+    "year": null,
+    "genre": "Soundtrack",
+    "edition": null,
+    "status": "Wanted",
+    "personalRating": null,
+    "favorite": false,
+    "image": null
   },
   {
     "slug": "royal-blood-typhoons",
